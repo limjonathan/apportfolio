@@ -1,0 +1,19 @@
+{
+  "name": "paulusalim-website",
+  "version": "1.0.0",
+  "description": "Premium Tactical Cyber & Clinical Informatics Personal Website for Paulus Alim",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "systems-engineer",
+    "clinical-informatics",
+    "cybersecurity",
+    "personal-website"
+  ],
+  "author": "Paulus Alim",
+  "license": "ISC"
+}
